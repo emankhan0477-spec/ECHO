@@ -1,0 +1,10 @@
+{
+    "name": "",
+    "personality": "NOVA",
+    "memories": [
+        "User: my name is eman",
+        "ECHO:  Hello Eman, it's nice to meet you! How can I assist you today? Remember, I am here to provide support and engage in conversation with you. If you ever feel uncomfortable or have any concerns, please let me know and I will adjust our interactions accordingly. Is there something specific you would like to talk about or any questions you have on your mind?",
+        "User: what is my name?",
+        "ECHO:  Your name, according to our previous interaction, is Eman. How can I assist you further today?"
+    ]
+}
